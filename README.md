@@ -27,10 +27,10 @@
 ---
 
 ### 🧪 QA & Business Analysis Portfolio Artifacts
-*(Structured documentation demonstrating end-to-end BA/QA rigor)*
-- 📋 **[Test Design & Defect Reports](./qa-samples)** — Test plans, user stories with structured acceptance criteria, and Jira-style bug reports.
-- 🔌 **[API & Data Validation](./api-testing)** — Postman collections, Swagger API documentation review, JSON payload validation, webhook testing, and SQLite queries for data integrity checks.
-- 📊 **[Process & Quality Dashboards](./qa-metrics)** — Examples of QA metrics, traceability matrices, and release readiness reports (Power BI / Notion).
+*(Structured documentation demonstrating end-to-end BA/QA rigor. Folders are pending creation and will be populated with real project artifacts).*
+- 📋 **Test Design & Defect Reports** — Test plans, user stories with structured acceptance criteria, and Jira-style bug reports.
+- 🔌 **API & Data Validation** — Postman collections, Swagger API documentation review, JSON payload validation, webhook testing, and SQLite queries for data integrity checks.
+- 📊 **Process & Quality Dashboards** — Examples of QA metrics, traceability matrices, and release readiness reports (Power BI / Notion).
 
 ---
 
